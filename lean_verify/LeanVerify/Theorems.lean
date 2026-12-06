@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms wheeler_delayed_choice_box_reentrancy_blocked
+#print axioms wheeler_delayed_choice_box_underpaid_rejected
+#print axioms wheeler_delayed_choice_box_zero_owner_rejected
+#print axioms wheeler_delayed_choice_box_mint_preserves_cap
+#print axioms wheeler_delayed_choice_box_mint_conserves_supply_diff
+end LeanVerify
